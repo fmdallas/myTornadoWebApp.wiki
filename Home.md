@@ -94,3 +94,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET'){
     parse_str(file_get_contents('php://input'), $param);
     print_r($param);
 }
+
+
+2，长链接：python socket 编程之三：长连接、短连接以及心跳
+
+http://www.cnblogs.com/xilouch/p/4618903.html
+
+3，python socket 编程之一：编写socket的基本步骤
+
+http://www.cnblogs.com/xilouch/p/4578528.html
+
+4，Python 网络编程说明第1/2页
+
+http://www.jb51.net/article/19751.htm
